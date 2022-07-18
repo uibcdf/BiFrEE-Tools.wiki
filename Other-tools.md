@@ -1,0 +1,1 @@
+Other tools doing binding free energy estimations based on molecular mechanics and implicit solvent:
